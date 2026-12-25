@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="theme-color" content="#100d12">
   <meta name="description" content="Хоукинс: неофициальная викторина по сериалу «Очень странные дела». Одиночная игра и дуэль на одном экране.">
   <title>Хоукинс — викторина</title>
@@ -14,10 +15,9 @@
 <body>
   <a class="skip" href="#app">Перейти к игре</a>
   <main>
-    <header><div class="topline"><small>ДЕЛО 011 / ХОУКИНС, ИНДИАНА</small><button id="mute" aria-pressed="true">Звук выключен</button></div><div class="signal" aria-hidden="true">● ЗАПИСЬ / 1986</div><h1>ОЧЕНЬ<br>СТРАННЫЕ ДЕЛА</h1><p class="sub">ВИКТОРИНА ИЗ ИЗНАНКИ</p></header>
+    <button id="mute" class="sound" type="button" aria-label="Звук выключен" aria-pressed="true"></button>
     <section id="app" tabindex="-1" aria-label="Викторина"></section>
     <noscript><p>Для игры включи JavaScript в настройках браузера.</p></noscript>
-    <footer>НЕОФИЦИАЛЬНАЯ ФАНАТСКАЯ ИГРА<br>СПОЙЛЕРЫ К СЕЗОНАМ 1–5 · НЕ СВЯЗАНА С NETFLIX</footer>
   </main>
 </body>
 </html>
